@@ -1,0 +1,77 @@
+# =====================================================
+# FRONTEND: React (frontend/ecom-frontend)
+# =====================================================
+frontend/ecom-frontend/node_modules/
+frontend/ecom-frontend/build/
+frontend/ecom-frontend/dist/
+
+# Environment files
+frontend/ecom-frontend/.env
+frontend/ecom-frontend/.env.local
+frontend/ecom-frontend/.env.*.local
+
+# Logs
+frontend/ecom-frontend/npm-debug.log*
+frontend/ecom-frontend/yarn-debug.log*
+frontend/ecom-frontend/yarn-error.log*
+
+# Caches
+frontend/ecom-frontend/.parcel-cache/
+frontend/ecom-frontend/.next/
+frontend/ecom-frontend/out/
+
+# =====================================================
+# BACKEND: Maven (backend/ecom-project)
+# =====================================================
+
+# Maven build output
+backend/ecom-project/target/
+
+# Maven-specific files
+backend/ecom-project/pom.xml.tag
+backend/ecom-project/pom.xml.releaseBackup
+backend/ecom-project/pom.xml.versionsBackup
+backend/ecom-project/pom.xml.next
+backend/ecom-project/release.properties
+
+# Java class files
+backend/ecom-project/**/*.class
+
+# =====================================================
+# IDE / EDITOR SETTINGS
+# =====================================================
+
+# IntelliJ / JetBrains
+.idea/
+*.iml
+out/
+
+# VSCode
+.vscode/
+
+# =====================================================
+# LOGS
+# =====================================================
+*.log
+logs/
+frontend/ecom-frontend/logs/
+backend/ecom-project/logs/
+
+# =====================================================
+# SYSTEM / OS FILES
+# =====================================================
+.DS_Store
+Thumbs.db
+
+# =====================================================
+# ENV FILES / SECRETS (Root)
+# =====================================================
+*.env
+*.env.local
+*.env.*.local
+
+# =====================================================
+# TEMP FILES
+# =====================================================
+*.tmp
+*.temp
